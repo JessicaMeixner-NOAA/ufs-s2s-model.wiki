@@ -1,0 +1,14 @@
+
+To port ufs-s2s-model to a new machine, the best thing to do is to look at a machine that it's already ported to and copy the template.  This is not a complete list of to-do's, but this is a good start: 
+
+1. You will need the NCEP libs: https://github.com/NOAA-EMC/NCEPLIBS and other modules.  You will also need modules for netcdf, rocoto, MPI, etc. 
+
+2. "NEMS":https://github.com/NOAA-EMC/NEMS and "NCEPLIBS-pyprodutil":https://github.com/NOAA-EMC/NCEPLIBS-pyprodutil will need to be ported to the machine you need. 
+
+3. Make sure that the machine is not set-up as not configured in "conf/before_components.mk":https://github.com/ufs-community/ufs-s2s-model/blob/develop/conf/before_components.mk 
+
+4. In the conf/ directory add a configure.fv3_coupled.${BUILD_TARGET} file (this file name is defined in the before_components.mk), BUILD_TARGET=$(FULL_MACHINE_ID).$(NEMS_COMPILER) within the NEMS fraemwork.  This is the one for hera, "configure.fv3_coupled.hera.intel":https://github.com/ufs-community/ufs-s2s-model/blob/develop/conf/configure.fv3_coupled.hera.intel
+
+Note the differences between /conf/configure.fv3_coupled.hera.intel and /conf/configure.fv3.hera.intel, similarly you will need to make sure that CPPFLAGS += -DFV3_CPLD -traditional
+
+5. 
