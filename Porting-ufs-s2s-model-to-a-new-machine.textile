@@ -1,7 +1,7 @@
 
 To port ufs-s2s-model to a new machine, the best thing to do is to look at a machine that it's already ported to and copy the template.  This is not a complete list of to-do's, but this is a good start: 
 
-1. You will need the NCEP libs: https://github.com/NOAA-EMC/NCEPLIBS and other modules.  You will also need modules for netcdf, rocoto, MPI, etc. 
+1. You will need the NCEP libs: https://github.com/NOAA-EMC/NCEPLIBS and other modules.  You will also need modules for netcdf, rocoto, ESMF, MPI, etc. 
 
 2. "NEMS":https://github.com/NOAA-EMC/NEMS and "NCEPLIBS-pyprodutil":https://github.com/NOAA-EMC/NCEPLIBS-pyprodutil will need to be ported to the machine you need. 
 
