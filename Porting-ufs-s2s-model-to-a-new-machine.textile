@@ -12,3 +12,7 @@ To port ufs-s2s-model to a new machine, the best thing to do is to look at a mac
 Note the differences between /conf/configure.fv3_coupled.hera.intel and /conf/configure.fv3.hera.intel, similarly you will need to make sure that CPPFLAGS += -DFV3_CPLD -traditional
 
 5. 
+
+
+
+(add steps for porting WW3 too!)
